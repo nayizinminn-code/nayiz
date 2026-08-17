@@ -1,0 +1,21 @@
+{
+    "name": "Nayi Zin Minn",
+    "short_name": "Nayi",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#F8F3FF",
+    "theme_color": "#6A1B9A",
+    "description": "Nayi Zin Minn's personal web application and portfolio.",
+    "icons": [
+        {
+            "src": "images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
